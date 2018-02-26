@@ -12,7 +12,12 @@
 
 * **30** Styling
 
-  * 30.1 Set state functions
+  * 30.1  className
 
-  * 30.2 Stateless Components
+  * 30.2 Sass, style sheets, style objects
+
+* **40** State
+  * 40.1 Set state functions
+
+  * 40.2 Stateless Components
 
